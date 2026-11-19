@@ -32,7 +32,7 @@ sourceSets {
             srcDir("../language/src/main/java")
             srcDir("../compiler/src/main/java")
             include("crml/web/**", "org/apache/logging/log4j/**", "crml/language/**",
-                    "crml/compiler/translation/**")
+                    "crml/compiler/translation/**", "crml/compiler/ExternalsExport*")
         }
     }
 }
